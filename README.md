@@ -1,5 +1,4 @@
-# A STORY STILL UNFOLDING — The Story of Chinmoy Kalita
-
+# Chinmoy Kalita (Portfolio)
 [![Live Production](https://img.shields.io/badge/Live-chinmoyk--ie.vercel.app-FBBF24?style=flat-square)](https://chinmoyk-ie.vercel.app/)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary%20%2F%20All%20Rights%20Reserved-red.svg?style=flat-square)](#intellectual-property--copyright-notice)
 [![Next.js](https://img.shields.io/badge/Next.js-15%20App%20Router-black?style=flat-square&logo=next.js)](https://nextjs.org/)
