@@ -207,9 +207,16 @@ export function MobileNavMenu({ isOpen, onClose }: MobileNavMenuProps) {
               Design
             </Link>
             <Link
-              href="/contact"
+              href="/resume"
               onClick={onClose}
               className="p-2.5 rounded-lg bg-theme-surface border border-theme-border hover:bg-theme-surface-elevated text-theme-text"
+            >
+              Resume
+            </Link>
+            <Link
+              href="/contact"
+              onClick={onClose}
+              className="col-span-2 p-2.5 rounded-lg bg-theme-surface border border-theme-border hover:bg-theme-surface-elevated text-theme-text"
             >
               Contact
             </Link>

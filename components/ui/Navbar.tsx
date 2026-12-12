@@ -80,6 +80,17 @@ export function Navbar() {
                 Design
               </Link>
               <Link
+                href="/resume"
+                className={cn(
+                  'px-3 py-1.5 rounded-full transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-chapter-accent',
+                  pathname === '/resume'
+                    ? 'bg-theme-surface-elevated text-theme-text font-semibold'
+                    : 'text-theme-muted hover:text-theme-text'
+                )}
+              >
+                Resume
+              </Link>
+              <Link
                 href="/contact"
                 className={cn(
                   'px-3 py-1.5 rounded-full transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-chapter-accent',

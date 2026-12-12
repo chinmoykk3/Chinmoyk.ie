@@ -27,6 +27,9 @@ export function Footer() {
               {social.platform}
             </a>
           ))}
+          <Link href="/resume" className="hover:text-stage-gold transition-colors underline-offset-4 hover:underline">
+            Resume
+          </Link>
           <Link href="/contact" className="hover:text-stage-gold text-cinema-text transition-colors font-medium">
             Get in touch &rarr;
           </Link>

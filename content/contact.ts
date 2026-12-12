@@ -54,15 +54,15 @@ const rawContact: ContactInfo = {
   socials: [
     {
       platform: 'GitHub',
-      url: 'https://github.com/chinmoyk',
-      handle: '@chinmoyk',
-      isPlaceholder: true,
+      url: 'https://github.com/chinmoykk3',
+      handle: 'github.com/chinmoykk3',
+      isPlaceholder: false,
     },
     {
       platform: 'LinkedIn',
-      url: 'https://linkedin.com/in/chinmoy-kalita',
-      handle: 'Chinmoy Kalita',
-      isPlaceholder: true,
+      url: 'https://www.linkedin.com/in/chinmoykk3',
+      handle: 'linkedin.com/in/chinmoykk3',
+      isPlaceholder: false,
     },
     {
       platform: 'Email',
